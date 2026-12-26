@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Helmet } from 'react-helmet';
 import { motion } from 'framer-motion';
@@ -121,6 +120,29 @@ const ContactPage = () => {
               Have questions? We'd love to hear from you
             </p>
           </motion.div>
+
+          <Card className="glass-card border-primary/30">
+            <CardContent className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div className="space-y-1">
+                <h2 className="text-xl font-bold text-[var(--text-primary)]">Explore digital currency</h2>
+                <p className="text-sm text-[var(--text-secondary)] font-medium">
+                  Use digital currency or create your own with Bloxology.
+                </p>
+              </div>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <Button asChild className="crypto-gradient text-white font-bold">
+                  <a href="https://bloxology.site" target="_blank" rel="noopener noreferrer">
+                    Use Digital Currency
+                  </a>
+                </Button>
+                <Button asChild variant="outline" className="border-primary/50 text-[var(--text-primary)] hover:bg-primary/10">
+                  <a href="https://build.bloxology.site" target="_blank" rel="noopener noreferrer">
+                    Create Your Own Currency
+                  </a>
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <motion.div

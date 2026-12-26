@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
@@ -13,6 +12,31 @@ const Footer = () => {
       </Helmet>
       <footer className="border-t border-border/50 glass-card">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div className="mb-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-xl border border-primary/20 p-5">
+            <div className="space-y-1">
+              <h2 className="text-lg font-bold text-[var(--text-primary)]">Explore digital currency</h2>
+              <p className="text-sm text-[var(--text-muted)]">Use digital currency or create your own.</p>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a
+                href="https://bloxology.site"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-md crypto-gradient px-4 py-2 text-sm font-bold text-white hover:opacity-90 transition-opacity"
+              >
+                Use Digital Currency
+              </a>
+              <a
+                href="https://build.bloxology.site"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-md border border-primary/50 px-4 py-2 text-sm font-bold text-[var(--text-primary)] hover:bg-primary/10 transition-colors"
+              >
+                Create Your Own Currency
+              </a>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="space-y-4">
               <Link to="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity duration-200">

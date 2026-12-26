@@ -27,7 +27,7 @@ const Footer = () => {
                 Use Digital Currency
               </a>
               <a
-                href="https://build.bloxology.site"
+                href="https://bloxology.digital/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-md border border-primary/50 px-4 py-2 text-sm font-bold text-[var(--text-primary)] hover:bg-primary/10 transition-colors"

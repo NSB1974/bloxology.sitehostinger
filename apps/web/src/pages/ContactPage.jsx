@@ -136,7 +136,7 @@ const ContactPage = () => {
                   </a>
                 </Button>
                 <Button asChild variant="outline" className="border-primary/50 text-[var(--text-primary)] hover:bg-primary/10">
-                  <a href="https://build.bloxology.site" target="_blank" rel="noopener noreferrer">
+                  <a href="https://bloxology.digital/" target="_blank" rel="noopener noreferrer">
                     Create Your Own Currency
                   </a>
                 </Button>
